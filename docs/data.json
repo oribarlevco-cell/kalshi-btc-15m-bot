@@ -1,5 +1,25 @@
 {
-  "generated_at": "2026-12-08T22:30:00.569137+00:00",
+  "generated_at": "2026-12-09T07:03:24.131059+00:00",
   "series_ticker": "KXBTC15M",
-  "error": "no_active_market"
+  "ticker": "KXBTC15M-26DEC090215-15",
+  "event_ticker": "KXBTC15M-26DEC090215",
+  "status": "active",
+  "close_time": "2026-12-09T07:15:00+00:00",
+  "time_remaining_seconds": 695.626962,
+  "floor_strike": 47580.72,
+  "yes_bid": 0.75,
+  "yes_ask": 0.76,
+  "no_bid": 0.24,
+  "no_ask": 0.25,
+  "last_price": 0.75,
+  "volume": 1104.28,
+  "open_interest": 1014.43,
+  "btc_price": 47659.12,
+  "probability_yes": 0.9998897032392473,
+  "confidence": 0.9997794064784946,
+  "sample_count": 5,
+  "rationale": "BTC $47,659.12 vs strike $47,580.72 (delta +78.40), sigma/sqrt(s)=0.000017, time_left=696s -> P(yes)=100.0%",
+  "divergence": null,
+  "trend_state": "bull",
+  "trend_rsi14": 56.16864086048311
 }
